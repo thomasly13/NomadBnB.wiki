@@ -11,31 +11,28 @@ NomadBnB, an Airbnb clone, is a reservation web application, where users can mak
   + Users can't use certain features without logging in, such as making reservations, creating reviews and hosting.
 
 ### 3. Listings (06/16, 4 days)
-  + Logged in users can create chirps
-  + Users can view a list chirps
-  + Logged in users can edit existing chirps
+  + Any user can look at rental locations.
+  + It will have pictures of the location
+  + Price per night 
+  + Star rating
 
 ### 4. Reservations (06/20, 2 days)
-  + Logged in users can 'like' chirps
-  + The like count is displayed for each chirp
+  + Logged in users can reserve stays at rental locations
+  + Users should not be able to reserve stays that have already been reserved
 
-### 5. Locations (06/22, 1 day)
-  + Users have a private dashboard of other user's chirps
-  + Users have a public profile of their own chirps
+### 5. Locations-Google Maps (06/22, 1 day)
+  + Show map feature to toggle between listings and map
+  + Every listing should have a location on google maps. 
+  + When looking at the map, users should see a marker that has the price per night at the location.
 
 ### 6. Reviews(06/23, 3 day)
-  + Users can search for other users through text to see that user's profile
+  + Logged-in Users can leave reviews of stays they have been at. 
+  + Any user can see reviews of a rental location.
 
 ### 7. Experiences(06/26, 2 day)
-  + Users can search for other users through text to see that user's profile
+  + There will be a nav bar of "experiences" such as beachside, lakeside, and national parks where which users can sort rental locations by.
 
+### 8. User/Host profiles and messaging(06/28, 2 day)
+  + Any user that has posted a stay, will have a host profile. Stays will be linked by host profiles, and user renter profiles. users and host will be able to chat for the duration of the stay.
 
-### 8. User/Host profiles(06/28, 2 day)
-  + Users can search for other users through text to see that user's profile
-
-### 9. User/Host profiles(06/28, 2 day)
-  + Users can search for other users through text to see that user's profile
-
-
-
-### 7. Production README (04/13, 0.5 days)
+### 9. Production README (06/13, 0.5 days)
