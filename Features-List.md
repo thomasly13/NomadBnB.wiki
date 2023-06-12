@@ -16,23 +16,25 @@ NomadBnB, an Airbnb clone, is a reservation web application, where users can mak
   + Price per night 
   + Star rating
 
-### 4. Reservations (06/20, 2 days)
-  + Logged in users can reserve stays at rental locations
-  + Users should not be able to reserve stays that have already been reserved
-
-### 5. Locations-Google Maps (06/22, 1 day)
+### 4. Locations-Google Maps (06/20, 1 day)
   + Show map feature to toggle between listings and map
   + Every listing should have a location on google maps. 
   + When looking at the map, users should see a marker that has the price per night at the location.
+
+### 5. Reservations (06/21, 2 days)
+  + Logged in users can reserve stays at rental locations
+  + Users should not be able to reserve stays that have already been reserved
+  + Users can also delete reservations, with a different refund policy depending on how far the trip is.
+  + Users can also edit a reservation, specifically the amount of guest they are bringing.
 
 ### 6. Reviews(06/23, 3 day)
   + Logged-in Users can leave reviews of stays they have been at. 
   + Any user can see reviews of a rental location.
 
-### 7. Experiences(06/26, 2 day)
+### 7. Experiences(06/26, 2 day)(bonus)
   + There will be a nav bar of "experiences" such as beachside, lakeside, and national parks where which users can sort rental locations by.
 
-### 8. User/Host profiles and messaging(06/28, 2 day)
+### 8. User/Host profiles and messaging(06/28, 2 day)(bonus)
   + Any user that has posted a stay, will have a host profile. Stays will be linked by host profiles, and user renter profiles. users and host will be able to chat for the duration of the stay.
 
 ### 9. Production README (06/13, 0.5 days)
