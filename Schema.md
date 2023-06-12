@@ -4,14 +4,14 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
+| `first_name`      | string    | not null                  |
+| `last_name`       | string    | not null                  |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many reservations`
@@ -27,11 +27,12 @@
 | `price`              | integer   | not null                       |
 | `address`            | string    | not null                       |
 | `coordinates`        | string    | not null                       |
+| `amenities`          | string    | not null                       |
 | `num_of_guests`      | integer   | not null                       |
 | `num_of_beds`        | integer   | not null                       |
 | `num_of_baths`       | integer   | not null                       |
 | `num_of_bedrooms`    | integer   | not null                       |
-| `owner_id`           | integer   | not null, indexed, foreign key |
+| `owner_id`           | bigint    | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -45,8 +46,8 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `listing_id`         | string    | not null, indexed, foreign key |
-| `renter_id`          | string    | not null, indexed, foreign key |
+| `listing_id`         | bigint    | not null, indexed, foreign key |
+| `renter_id`          | bigint    | not null, indexed, foreign key |
 | `num_of_guests`      | integer   | not null                       |
 | `check_in_date`      | datetime  | not null                       |
 | `check_out_date`     | datetime  | not null                       |
@@ -66,7 +67,9 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `reviewer_id`     | bigint    | not null, indexed, foreign key |
-| `rental_id`       | integer   | not null, indexed, foreign key |             
+| `rental_id`       | bigint    | not null, indexed, foreign key | 
+| `rating`          | integer   | not null                       | 
+| `body`            | text      |                                |            
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
