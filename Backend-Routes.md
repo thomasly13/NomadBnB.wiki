@@ -28,7 +28,7 @@
 + `DELETE /api/reviews/:id` - delete a review
 
 ### `listings`
-+ 'GET /api/listings' - return listings index
++ `GET /api/listings` - return listings index
 + `GET /api/listings/:id` - return specific listings
 + `POST /api/listings` - create a listing
 + `PATCH /api/listings/:id` - edit a listing
