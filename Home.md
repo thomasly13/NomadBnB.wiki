@@ -1,4 +1,5 @@
 Welcome to the NomadBnB wiki!
+NomadBnB is a Airbnb copy where users can rent out short term rentals anywhere they want. The listings are user ran where anyone can post their second home or room out for rental. Users are able to create reviews for listings they have stayed at and rate their overall experience.
 
 # NomadBnB Design Documents
 
