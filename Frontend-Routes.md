@@ -18,10 +18,10 @@
 + `/listing/new`
   + `ListingForm`
 + `/reservation/:listingId`
- + `ReservationDetails`
+  + `ReservationDetails`
 + `/reservation/:listingId/edit`
- + `ReservationForm`
- + `ReservationDeleteButton`
+  + `ReservationForm`
+  + `ReservationDeleteButton`
 + `/users/:userId`
   + `UserShow`
   + `ReservationIndex`
