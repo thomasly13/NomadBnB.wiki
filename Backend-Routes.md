@@ -24,7 +24,7 @@
 ### `reviews`
 + `GET /api/reviews/:id` - return specific review
 + `POST /api/reviews/` - create a review
-+ `PATCH /api/reviews/:id` - edit a chirp
++ `PATCH /api/reviews/:id` - edit a review
 + `DELETE /api/reviews/:id` - delete a review
 
 ### `listings`
