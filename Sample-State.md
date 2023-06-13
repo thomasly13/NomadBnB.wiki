@@ -56,6 +56,10 @@
         }
     }
   },
+  ui: {
+    loading: true,
+    modal: true
+  },
   errors: {
     login: ["Incorrect username/password combination"]
   },
