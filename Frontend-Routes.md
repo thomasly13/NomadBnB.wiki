@@ -1,20 +1,28 @@
 ## Frontend Routes
 + `/`
-  + `Splash`
-+ `/login`
-  + `SessionForm`
-+ `/signup`
-  + `SessionForm`
-+ `/feed`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
+  + `NomadBnB`
+  + `ListingsIndex`
+  + `Login`
+  + `SignUp`
++ `/map`
+  + `DisplayMap`
++ `/listing/:listingId`
+  + `ListingComponent`
+   + `DisplayMap`
+   + `DisplayCalendar`
+   + `ResevationForm`
+   + `Reviews`
++ `/listing/:listingId/edit`
+  + `ListingForm`
+  + `ListingDeleteButton`
++ `/listing/new`
+  + `ListingForm`
++ `/reservation/:listingId`
+ + `ReservationDetails`
++ `/reservation/:listingId/edit`
+ + `ReservationForm`
+ + `ReservationDeleteButton`
 + `/users/:userId`
-  + `ProfileComponent`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/chirps/new`
-  + `ChirpForm`
-+ `/chirps/:chirpId`
-  + `ChirpShow`
-+ `/chirps/:chirpId/edit`
-  + `ChirpForm`
+  + `UserShow`
+  + `ReservationIndex`
+  + `ListingIndex`
