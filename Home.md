@@ -3,7 +3,7 @@ NomadBnB is a Airbnb copy where users can rent out short term rentals anywhere t
 
 # NomadBnB Design Documents
 
-+ [Sample State](https://nomadbnbs-68808b688fd4.herokuapp.com/)
++ [Live Link](https://nomadbnbs-68808b688fd4.herokuapp.com/)
 
 + [Feature List](https://github.com/thomasly13/NomadBnB/wiki/Features-List)
 + [Schema](https://github.com/thomasly13/NomadBnB/wiki/Schema)
